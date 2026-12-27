@@ -1,0 +1,137 @@
+# Formação Claude Pro · curso de Claude e Claude Code · Impacta + Olhar Digital
+
+> Curso de Claude online e ao vivo, da Impacta Treinamentos em parceria com o Olhar Digital: 15 horas em 5 noites para usar Claude, Claude Code, Skills, RAG e agentes de IA em tarefas reais do trabalho. Não é preciso saber programar. Também conhecido como "Formação Claude Pro: Do Cowork ao Code".
+
+- Página oficial: https://claude.impacta.com.br/
+- Mesma página no site da Impacta: https://www.impacta.com.br/cursos/claude
+- Formato: 100% online, ao vivo, com professor. Segunda a sexta, das 19h às 22h (horário de Brasília)
+- Próximas turmas: 15/02/2027 a 19/02/2027
+- Certificado: 15 horas, emitido por Impacta e Olhar Digital
+- Investimento: preço de tabela de R$ 1.699. O consultor apresenta a condição especial e as formas de pagamento
+- Pré-requisito: plano pago Claude Pro, contratado à parte
+- Reembolso integral em até 7 dias após a inscrição
+- Empresas: condições a partir de 5 inscrições, turma fechada e nota fiscal
+- Contato: WhatsApp (11) 3254-8300
+
+## Diferenciais
+
+- Ao vivo, com professor e dúvidas respondidas na hora
+- Parceria da Impacta (35+ anos, 2 milhões de alunos, 30 mil empresas) com o Olhar Digital (20+ anos cobrindo tecnologia)
+- Certificado com as duas marcas
+- 5 entregas do aluno, com tarefas do próprio trabalho, e 20 projetos práticos em aula
+- Do uso sem código ao Claude Code com Excel, SQL e APIs
+- Regras de uso seguro de IA e plano de 30 dias
+- Aulas gravadas e comunidade da turma
+
+## Programa
+
+### Noite 1: Fundamentos e Skills
+- Prompt profissional: papel, contexto, tarefa, formato e limites
+- Projetos com memória e instruções fixas
+- Skills: um padrão da sua função que a IA repete
+
+### Noite 2: Agentes, RAG e documentos
+- RAG: perguntas e respostas sobre contratos, manuais e atas
+- Ata automática, com decisões, prazos e responsáveis
+- Painel interativo a partir dos seus dados
+
+### Noite 3: Agentes por área e regras de uso
+- Agentes que monitoram, consolidam, analisam e avisam
+- CRM simples e quadro de tarefas com IA
+- Governança e Shadow AI: acesso, dados sensíveis e aprovação
+
+### Noite 4: Excel, SQL, APIs e relatórios
+- Claude Code no computador: lê, executa, testa e corrige
+- Excel, banco SQL, APIs e pastas de rede conectados
+- Coleta de dados na web e relatório automático
+
+### Noite 5: Equipe de agentes e projeto final
+- Team Agents: o exemplo do fechamento mensal
+- Aplicativo com login e banco de dados no Supabase
+- Agente auditor, que aponta inconsistências
+
+## Os 20 projetos práticos
+
+1. Organizar e priorizar a caixa de entrada
+2. Planilha financeira gerada por IA
+3. RAG sobre PDF interno
+4. Revisão de código com o Claude Code
+5. Atendimento de vendas no WhatsApp
+6. Painel que se atualiza sozinho
+7. Análise de contratos
+8. Resumo de reuniões
+9. Pesquisa profunda em fontes externas
+10. Agente que executa no terminal
+11. Rotina de dados com Excel
+12. Consulta SQL em português
+13. Integração com APIs
+14. Skill de marketing
+15. Skill de RH
+16. Agente de análise financeira
+17. FAQ automatizado
+18. Gerador de relatórios executivos
+19. Validador de dados com regras de negócio
+20. Projeto final com Team Agents
+
+## Perguntas frequentes
+
+### O que é um agente de IA?
+É uma IA com um problema para resolver. Ela recebe um objetivo, usa os arquivos e as ferramentas que você liberou e segue os passos até entregar o resultado. Você define a tarefa e confere antes de usar.
+
+### Qual é a diferença entre usar o chat e ter um agente?
+No chat, você manda uma pergunta por vez, recebe um texto para copiar e ajustar e explica tudo de novo na semana seguinte. O agente recebe o objetivo e os arquivos, lê, compara, monta, avisa o que não bate e repete o seu padrão.
+
+### O que é ser Builder?
+É deixar de só conversar com a IA e passar a construir com ela. Builder é quem vê um problema do trabalho e monta o agente que resolve, sem precisar ser programador. É um jeito de trabalhar, não um cargo.
+
+### O que é o Claude Code?
+É a ferramenta da Anthropic em que o Claude lê arquivos, escreve código, executa e corrige no seu computador. No curso, você usa o Claude Code nas duas últimas noites, com Excel, SQL e APIs.
+
+### O curso ensina Claude Code, Skills e RAG?
+Sim. Nas três primeiras noites você cria Skills, consulta seus documentos com RAG e configura agentes, na parte que ficou conhecida como Claude Cowork. Nas duas últimas, usa o Claude Code com Excel, SQL e APIs.
+
+### Preciso saber programar?
+Não. As três primeiras noites são sem código. Nas duas últimas você usa o Claude Code com o professor acompanhando: você descreve o que precisa e ele escreve o código.
+
+### O curso serve para a minha função?
+Serve para quem trabalha com documentos, planilhas, relatórios ou atendimento: marketing, financeiro, RH, jurídico, operações, tecnologia e gestão. Você cria uma Skill e um agente da sua área.
+
+### Preciso assinar o Claude?
+Sim. As aulas usam o plano pago Claude Pro, contratado por você direto com a Anthropic antes da primeira aula. A assinatura não está incluída no valor da formação.
+
+### Tem curso de Claude presencial em São Paulo?
+Esta formação não tem turma presencial. Ela é 100% online e ao vivo, de segunda a sexta, das 19h às 22h, com professor e tira-dúvidas durante a aula. Você participa de qualquer cidade.
+
+### Quais são as próximas turmas?
+15/02 a 19/02, online e ao vivo, de segunda a sexta, das 19h às 22h (horário de Brasília).
+
+### Já existem cursos gratuitos da Anthropic. Por que fazer este?
+Os materiais gratuitos são um bom começo para conhecer a ferramenta. Aqui o ponto de partida é uma tarefa do seu trabalho: você constrói em turma, em português, com professor ao vivo, e termina com cinco entregas suas.
+
+### Claude ou ChatGPT: qual usar no trabalho?
+Depende da tarefa. Esta formação usa o Claude porque o programa foi montado com Skills, agentes e Claude Code. O método vale para outras ferramentas: definir o objetivo, dar os arquivos, escrever as regras e conferir o resultado.
+
+### Quem oferece o curso?
+A Impacta, escola de tecnologia com mais de 35 anos, em parceria com o Olhar Digital, portal brasileiro de tecnologia. O certificado leva as duas marcas.
+
+### Tem certificado? É da Anthropic?
+Sim, tem certificado de 15 horas, emitido por Impacta e Olhar Digital. Ele serve para horas complementares e processo seletivo. Não é uma certificação da Anthropic: a formação é independente.
+
+### Perdi uma aula. E agora?
+Todas as aulas ficam gravadas na plataforma da Impacta, sem prazo para rever. O melhor é estar ao vivo, para tirar dúvida na hora.
+
+### Posso usar dados da minha empresa?
+Você pode trabalhar com a sua tarefa real, com dados anonimizados ou de teste. A terceira noite trata justamente de regras de uso e do que não deve ir para a IA. Siga também a política da sua empresa.
+
+### Quanto custa a formação?
+O preço de tabela é R$ 1.699. O consultor apresenta a condição especial e as formas de pagamento para o seu caso.
+
+### Vocês fazem treinamento de Claude para empresas?
+Sim. Fazemos turma fechada, há condições especiais a partir de 5 inscrições e emitimos nota fiscal. No formulário, escolha "Minha empresa".
+
+### E se eu me arrepender?
+Você tem reembolso integral em até 7 dias após a inscrição.
+
+## Aviso
+
+Curso independente. Claude, Claude Pro e Claude Code são marcas da Anthropic, que não patrocina nem endossa esta formação.

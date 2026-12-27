@@ -1,9 +1,10 @@
 name: Campaign switch
 
 # Roda diariamente 00:05 BRT (= 03:05 UTC, UTC-3 sem DST).
-# Se houver switch em campaigns-schedule.json pra hoje, aplica via
-# scripts/campaign-switch.mjs. Motor (commit + push + redeploy Coolify)
-# vive em eduardoendo-hub/lp-automation (composite action).
+# No dia em que uma turma começa, scripts/trocar-turma.mjs copia agenda/<data>/
+# para site/. O motor (redeploy no Coolify quando há commit) vive em
+# eduardoendo-hub/lp-automation (composite action).
+# A rotina antiga (campaigns-schedule.json + campaign-switch.mjs) só servia à página anterior.
 
 on:
   schedule:
@@ -23,6 +24,6 @@ jobs:
 
       - uses: eduardoendo-hub/lp-automation/.github/actions/campaign-switch@main
         with:
-          switch-script:      scripts/campaign-switch.mjs
+          switch-script:      scripts/trocar-turma.mjs
           coolify-deploy-url: ${{ secrets.COOLIFY_DEPLOY_WEBHOOK_LP }}
           coolify-token:      ${{ secrets.COOLIFY_TOKEN }}

@@ -1,0 +1,57 @@
+# Formação Claude Pro · curso de Claude e Claude Code · Impacta + Olhar Digital
+
+> Curso de Claude online e ao vivo, da Impacta Treinamentos em parceria com o Olhar Digital: 15 horas em 5 noites para usar Claude, Claude Code, Skills, RAG e agentes de IA em tarefas reais do trabalho. Não é preciso saber programar. Também conhecido como "Formação Claude Pro: Do Cowork ao Code".
+
+- Página oficial: https://claude.impacta.com.br/
+- Mesma página no site da Impacta: https://www.impacta.com.br/cursos/claude
+- Formato: 100% online, ao vivo, com professor. Segunda a sexta, das 19h às 22h (horário de Brasília)
+- Próximas turmas: 15/02/2027 a 19/02/2027
+- Certificado: 15 horas, emitido por Impacta e Olhar Digital
+- Investimento: preço de tabela de R$ 1.699. O consultor apresenta a condição especial e as formas de pagamento
+- Pré-requisito: plano pago Claude Pro, contratado à parte
+- Reembolso integral em até 7 dias após a inscrição
+- Empresas: condições a partir de 5 inscrições, turma fechada e nota fiscal
+- Contato: WhatsApp (11) 3254-8300
+
+## Diferenciais
+
+- Ao vivo, com professor e dúvidas respondidas na hora
+- Parceria da Impacta (35+ anos, 2 milhões de alunos, 30 mil empresas) com o Olhar Digital (20+ anos cobrindo tecnologia)
+- Certificado com as duas marcas
+- 5 entregas do aluno, com tarefas do próprio trabalho, e 20 projetos práticos em aula
+- Do uso sem código ao Claude Code com Excel, SQL e APIs
+- Regras de uso seguro de IA e plano de 30 dias
+- Aulas gravadas e comunidade da turma
+
+## Programa
+
+### Noite 1: Fundamentos e Skills
+- Prompt profissional: papel, contexto, tarefa, formato e limites
+- Projetos com memória e instruções fixas
+- Skills: um padrão da sua função que a IA repete
+
+### Noite 2: Agentes, RAG e documentos
+- RAG: perguntas e respostas sobre contratos, manuais e atas
+- Ata automática, com decisões, prazos e responsáveis
+- Painel interativo a partir dos seus dados
+
+### Noite 3: Agentes por área e regras de uso
+- Agentes que monitoram, consolidam, analisam e avisam
+- CRM simples e quadro de tarefas com IA
+- Governança e Shadow AI: acesso, dados sensíveis e aprovação
+
+### Noite 4: Excel, SQL, APIs e relatórios
+- Claude Code no computador: lê, executa, testa e corrige
+- Excel, banco SQL, APIs e pastas de rede conectados
+- Coleta de dados na web e relatório automático
+
+### Noite 5: Equipe de agentes e projeto final
+- Team Agents: o exemplo do fechamento mensal
+- Aplicativo com login e banco de dados no Supabase
+- Agente auditor, que aponta inconsistências
+
+Versão completa: https://claude.impacta.com.br/llms-full.txt
+
+## Aviso
+
+Curso independente. Claude, Claude Pro e Claude Code são marcas da Anthropic, que não patrocina nem endossa esta formação.
