@@ -26,29 +26,44 @@
 ## Programa
 
 ### Noite 1: Fundamentos e Skills
-- Prompt profissional: papel, contexto, tarefa, formato e limites
-- Projetos com memória e instruções fixas
-- Skills: um padrão da sua função que a IA repete
+- Diagnóstico: como a sua empresa usa IA hoje e onde dá para ganhar tempo
+- Como o Claude pensa: raciocínio, janela de contexto (quanto ele lê de uma vez) e limites reais
+- Prompt profissional: papel, contexto, tarefa, formato e restrições
+- Projetos no Cowork: instruções de sistema e memória que fica de uma conversa para outra
+- Skills por função: exemplos de análise de risco, trader, planejamento, jurídico e atendimento
+- Instrução comum ou Skill: a diferença entre um pedido genérico e uma Skill bem construída
 
 ### Noite 2: Agentes, RAG e documentos
-- RAG: perguntas e respostas sobre contratos, manuais e atas
-- Ata automática, com decisões, prazos e responsáveis
-- Painel interativo a partir dos seus dados
+- Reuniões: ata automática com decisões, responsáveis e prazos
+- RAG, etapa por etapa: entrada dos documentos, embeddings, vector store (o índice de busca) e resposta
+- Chatbot com RAG: perguntas e respostas sobre os documentos internos da sua área
+- Painel interativo: dados de uma API pública e insights escritos pela IA
+- Análise exploratória (EDA): agentes que encontram padrões e fazem previsões
+- Exercício seu: prática com a base real da sua operação
 
 ### Noite 3: Agentes por área e regras de uso
-- Agentes que monitoram, consolidam, analisam e avisam
-- CRM simples e quadro de tarefas com IA
-- Governança e Shadow AI: acesso, dados sensíveis e aprovação
+- Cinco tipos de agente: monitor, consolidador, analista, notificador e auditor
+- Fluxo do agente: os passos configurados em português, sem código
+- Consolidador e Mini-CRM: relatórios reunidos e funil de vendas com ajuda da IA
+- Kanban em tempo real: quadro de tarefas sincronizado com o seu fluxo de trabalho
+- Shadow AI: riscos do uso escondido de IA, como reduzir e quais regras adotar
+- Seu compromisso: uma automação rodando em uma semana
 
 ### Noite 4: Excel, SQL, APIs e relatórios
-- Claude Code no computador: lê, executa, testa e corrige
-- Excel, banco SQL, APIs e pastas de rede conectados
-- Coleta de dados na web e relatório automático
+- Claude Code no terminal: o que muda em relação ao Cowork e como ele testa e corrige o próprio código
+- Leitor de Excel: lê dados financeiros em xlsx e monta o relatório com a sua planilha
+- Coleta na web (scraping): dados de mercado em CSV e um tema que você escolhe
+- Banco de dados: leitura de SQLite e de bases internas da sua área
+- APIs: consulta repetida a uma API financeira e dados de commodities
+- Pastas de rede: OneDrive e servidor de arquivos, com regras de uso seguro
 
 ### Noite 5: Equipe de agentes e projeto final
-- Team Agents: o exemplo do fechamento mensal
-- Aplicativo com login e banco de dados no Supabase
-- Agente auditor, que aponta inconsistências
+- Agentes auditores: análise de inconsistências financeiras
+- Landing page com IA: página que capta leads, com IA integrada
+- Sistema web local: Flask e SQLite, com gestão de usuários
+- Aplicativo multiusuário: Supabase com RLS (Row-Level Security): cada pessoa só acessa os dados que pode ver
+- Team Agents: vários agentes no fechamento mensal automatizado
+- Skill do zero e projeto final: tudo integrado, com um plano de 30 dias
 
 ## Os 20 projetos práticos
 
