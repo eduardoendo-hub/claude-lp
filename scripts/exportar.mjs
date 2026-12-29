@@ -83,4 +83,6 @@ return curso.hasCourseInstance.map((x) => x.startDate.slice(0, 10));
 for (const inicio of gerar('', site)) gerar(inicio, path.join(agenda, inicio));
 fs.writeFileSync(path.join(site, 'robots.txt'), fs.readFileSync('robots.txt', 'utf8').replace('canonical: www.impacta.com.br/cursos/claude', 'canonical: claude.impacta.com.br').replace(/^Sitemap:.*$/m, `Sitemap: ${URL_}sitemap.xml`));
 for (const f of ['favicon.ico', 'logo-impacta.png', 'logo-olhar-digital.webp', 'compartilhar.jpg']) fs.copyFileSync(f, path.join(site, f)); // endereços já indexados continuam vivos
+// O espelho www.impacta.com.br/cursos/claude guarda o HTML por até 1 hora: as fontes da versão anterior seguem no ar para ele não quebrar.
+for (const f of ['bricolage-grotesque-latin-wght-normal.woff2', 'caveat-latin-700-normal.woff2']) fs.copyFileSync(path.join(fonte, 'public/ofertas/fonts', f), path.join(site, 'assets', 'fonts-' + f));
 console.log('pronto ·', Object.keys(feitos).length, 'arquivos em site/assets');
